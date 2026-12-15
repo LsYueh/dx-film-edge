@@ -72,6 +72,9 @@ console.log(clock31);
 
 Clock Track data is returned as a packed `Uint8Array`.
 
+### 31-cell Visualization
+![DX film edge barcode](/docs/DxFilmEdge.png)
+
 ## Development
 
 ```bash
